@@ -38,6 +38,13 @@
       "title": "11〜−8",
       "deadline": "10月1日(木) 18:13",
       "isManual": true
+    },
+    {
+      "id": "manual_1796101304089",
+      "subject": "社会",
+      "title": "期末対策プリント",
+      "deadline": "12月1日(火) 14:00",
+      "isManual": true
     }
   ],
   "hidden_tasks": [
