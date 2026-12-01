@@ -45,6 +45,13 @@
       "title": "期末対策プリント",
       "deadline": "12月1日(火) 14:00",
       "isManual": true
+    },
+    {
+      "id": "manual_1796101405146",
+      "subject": "社会",
+      "title": "語句チェック⑬",
+      "deadline": "12月1日(火) 20:30",
+      "isManual": true
     }
   ],
   "hidden_tasks": [
