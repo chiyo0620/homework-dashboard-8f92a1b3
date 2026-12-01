@@ -80,6 +80,13 @@
       "title": "単元テスト直し",
       "deadline": "12月1日(火) 20:30",
       "isManual": true
+    },
+    {
+      "id": "manual_1796102041541",
+      "subject": "国語",
+      "title": "文法見直し",
+      "deadline": "12月1日(火) 20:20",
+      "isManual": true
     }
   ],
   "hidden_tasks": [
